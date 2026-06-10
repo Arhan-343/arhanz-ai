@@ -1,0 +1,6 @@
+{
+  "name": "Arhan AI",
+  "description": "Next-generation intelligent operating companion, featuring advanced chats, futuristic themes, session memory, and voice assistance.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
